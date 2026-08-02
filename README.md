@@ -117,7 +117,6 @@ Este projeto foi pensado para ser uma ferramenta de consulta e comparação de p
 
 - **Apenas dados públicos**: O projeto acessa somente páginas de produtos que qualquer pessoa pode ver sem fazer login, sem quebrar nenhuma proteção ou acessar áreas restritas.
 - **Respeito aos servidores**: Para não sobrecarregar os sites das lojas, o projeto usa intervalos aleatórios entre as requisições, simulando uma navegação mais natural.
-- **Sem dados pessoais**: São coletados apenas informações comerciais (preços e especificações de produtos), nunca dados de usuários ou clientes.
 - **Uso informativo**: Os dados são apresentados para fins de comparação de custo-benefício e pertencem às respectivas lojas.
 - **Diretrizes das lojas**: O acesso foi verificado conforme as regras publicadas nos `robots.txt` de cada site e ajustado quando necessário.
 
