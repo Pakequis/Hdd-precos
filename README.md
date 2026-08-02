@@ -1,15 +1,20 @@
-# HD Preços - Pipeline de Extração de Preços
+# HD Preços - Encontre o Melhor Custo por GB
 
 ## Visão Geral
 
-Pipeline automatizada que extrai preços de HDs internos de 3 lojas brasileiras (Pichau, Kabum e Terabyte), consolida os dados em CSV, valida as informações e gera um dashboard HTML interativo com ordenação por preço, preço por GB, capacidade e loja.
+Pipeline automatizada que extrai preços de HDs internos de 3 lojas brasileiras (Pichau, Kabum e Terabyte), calcula o custo por GB de cada produto e gera uma comparação interativa para identificar qual HD oferece o melhor custo-benefício.
+
+## Objetivo do Projeto
+
+O objetivo principal deste projeto é auxiliar o consumidor a identificar qual HD interno possui o melhor custo por GB no mercado brasileiro. Para isso, a pipeline coleta preços de HDs nas principais lojas online, calcula automaticamente o preço por gigabyte de cada produto e apresenta os resultados em um dashboard interativo, ordenado pelo custo-benefício de cada modelo.
 
 ## Funcionalidades
 
 - Extração automatizada com Selenium e `undetected_chromedriver`
+- Cálculo automático do custo por GB de cada HD
 - Consolidação dos CSVs individuais em um único arquivo
 - Validação de dados (formato e consistência)
-- Dashboard HTML interativo com ordenação por coluna
+- Dashboard HTML interativo com ordenação por custo-benefício, preço, capacidade e loja
 - Tratamento de falhas com retry e logging detalhado
 - Detecção automática da versão do Chrome
 
@@ -62,7 +67,7 @@ python main.py
 1. **Extração** - coleta produtos das 3 lojas (com retry de 2 tentativas por loja)
 2. **Consolidação** - concatena os CSVs individuais em `dados.csv`
 3. **Validação** - verifica formato dos campos e consistência dos dados
-4. **Geração HTML** - cria `pagina.html` com tabela interativa e ordenável
+4. **Geração HTML** - cria `pagina.html` com tabela interativa e ordenável por custo-benefício (preço por GB)
 
 ### Saídas geradas
 
