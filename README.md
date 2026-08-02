@@ -94,6 +94,30 @@ python main.py
 - **Preço**: Captura o preço à vista dentro de spans sob a classe `product-item__new-price`.
 - **Filtros**: Verifica disponibilidade em estoque e exclui SSDs e HDs externos.
 
+## Aviso sobre a Vida Útil dos Scrapers
+
+**ATENÇÃO**: Este projeto depende da estrutura HTML atual dos sites da Pichau, Kabum e Terabyte. As lojas atualizam seus layouts, classes CSS, seletores e proteções anti-bot com frequência, o que pode fazer com que os scrapers parem de funcionar a qualquer momento sem aviso prévio.
+
+Se a extração falhar ou retornar poucos produtos, verifique:
+
+- Se os sites-alvo mudaram sua estrutura (inspecione manualmente as páginas)
+- Se o Chrome foi atualizado para uma versão incompatível com o `undetected_chromedriver`
+- Se há proteções adicionais (CAPTCHA, Cloudflare, bloqueio por IP)
+
+A manutenção periódica dos seletores e estratégias de extração pode ser necessária para manter o projeto funcionando.
+
+## Conformidade Legal
+
+O projeto foi desenvolvido de acordo com a legislação brasileira sobre coleta de dados públicos para fins de comparação de preços. Pontos de conformidade:
+
+- **Artigo 154-A do Código Penal (Invasão de Dispositivo)**: Não se aplica. O projeto acessa apenas páginas de produtos visíveis a qualquer usuário anônimo, sem quebra de segredo, senhas ou áreas restritas.
+- **Artigo 187 do Código Civil (Abuso de Direito)**: Mitigado. Intervalos aleatórios (3 a 5 segundos) são aplicados entre requisições para não sobrecarregar os servidores das lojas.
+- **LGPD (Lei Geral de Proteção de Dados)**: Não se aplica. O projeto coleta apenas dados comerciais (preços, especificações técnicas de produtos), não dados pessoais de indivíduos.
+- **Lei 9.279/96 (Propriedade Industrial)**: Em conformidade. A comparação de preços para fins informativos é permitida; o projeto não copia layouts, não usa marcas para enganar consumidores e não deprecia concorrentes.
+- **robots.txt**: O acesso foi verificado e ajustado conforme as diretrizes publicadas pelas lojas.
+
+Os dados coletados são de caráter informativo e pertencem às respectivas lojas.
+
 ## Diagnóstico e Solução de Problemas
 
 | Problema | Solução |

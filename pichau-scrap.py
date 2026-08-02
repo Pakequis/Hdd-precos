@@ -12,6 +12,7 @@ from selenium.common.exceptions import TimeoutException, NoSuchElementException
 
 from src.utils import (
     log_mensagem,
+    delay_aleatorio,
     formatar_preco,
     extrair_capacidade,
     calcular_preco_por_gb,
@@ -186,8 +187,8 @@ def executar_extracao() -> list:
                     time.sleep(1)
                     botao_proxima.click()
 
-                    # Aguardar carregar a nova página
-                    time.sleep(5)
+                    # Aguardar carregar a nova página (com atraso aleatorio)
+                    delay_aleatorio(3, 6)
                     WebDriverWait(driver, 15).until(
                         EC.presence_of_element_located((By.CLASS_NAME, "MuiCardContent-root"))
                     )

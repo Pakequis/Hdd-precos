@@ -120,6 +120,9 @@ def gerar_html(arquivo_csv: str, arquivo_html: str) -> None:
 
         html_file.write("""        </tbody>
     </table>
+    <footer style="margin-top: 20px; padding: 15px; background: #f9f9f9; border: 1px solid #ddd; border-radius: 4px; font-size: 0.85em; color: #555;">
+        <p><strong>Aviso:</strong> Os dados exibidos nesta página são de caráter informativo, coletados de fontes publicamente acessíveis para fins de comparação de preços. As informações pertencem às respectivas lojas. Preços e disponibilidade podem sofrer alterações sem aviso prévio.</p>
+    </footer>
     <script>
         let currentColumn = 1;
         let currentOrder = 'asc';

@@ -12,6 +12,7 @@ import os
 
 from src.utils import (
     log_mensagem,
+    delay_aleatorio,
     formatar_preco,
     extrair_capacidade,
     calcular_preco_por_gb,
@@ -156,7 +157,7 @@ def executar_extracao() -> list:
                 "https://www.kabum.com.br/hardware/disco-rigido-hd"
                 "?page_number={page}&page_size=30"
                 "&facet_filters=eyJrYWJ1bV9wcm9kdWN0IjpbInRydWUiXSw"
-                "iSW50ZXJmYWNlIjpbIlNBVEEiXX0=&sort=most_searched"
+                "iSW50ZXJmYWNlIjpbIlNBVEEiXX0="
             )
             pagina_atual = 1
             max_paginas = 10
@@ -203,6 +204,9 @@ def executar_extracao() -> list:
                     break
 
                 pagina_atual += 1
+
+                if pagina_atual <= max_paginas:
+                    delay_aleatorio(3, 5)
 
             if dados_produtos:
                 break

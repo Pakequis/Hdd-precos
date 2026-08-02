@@ -12,6 +12,7 @@ import os
 
 from src.utils import (
     log_mensagem,
+    delay_aleatorio,
     formatar_preco,
     extrair_capacidade,
     calcular_preco_por_gb,
@@ -166,8 +167,8 @@ def executar_extracao() -> list:
         except Exception as e:
             log_mensagem(f"Erro na tentativa {tentativa}: {str(e)}")
             if tentativa < max_tentativas:
-                log_mensagem("Aguardando 5 segundos para nova tentativa...")
-                time.sleep(5)
+                log_mensagem("Aguardando intervalo aleatorio para nova tentativa...")
+                delay_aleatorio(3, 6)
         finally:
             if driver:
                 log_mensagem("Fechando o navegador.")

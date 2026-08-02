@@ -1,8 +1,25 @@
 """Módulo compartilhado com funções utilitárias para os scrapers."""
 
+import random
 import re
+import time
 from datetime import datetime
 from typing import Union
+
+
+def delay_aleatorio(min_segundos: int = 3, max_segundos: int = 5) -> None:
+    """Aguarda um intervalo aleatorio entre requisições.
+
+    Simula comportamento humano para nao sobrecarregar os servidores das lojas
+    e evitar bloqueios por excesso de requisicoes.
+
+    Args:
+        min_segundos: Valor minimo do intervalo em segundos (padrao: 3).
+        max_segundos: Valor maximo do intervalo em segundos (padrao: 5).
+    """
+    intervalo = random.uniform(min_segundos, max_segundos)
+    log_mensagem(f"Aguardando {intervalo:.1f} segundos (delay aleatorio)...")
+    time.sleep(intervalo)
 
 
 def log_mensagem(mensagem: str, arquivo_log: str = None) -> None:
