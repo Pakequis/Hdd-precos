@@ -111,17 +111,17 @@ Se a extração falhar ou retornar poucos produtos, verifique:
 
 A manutenção periódica dos seletores e estratégias de extração pode ser necessária para manter o projeto funcionando.
 
-## Conformidade Legal
+## Considerações sobre o Uso
 
-O projeto foi desenvolvido de acordo com a legislação brasileira sobre coleta de dados públicos para fins de comparação de preços. Pontos de conformidade:
+Este projeto foi pensado para ser uma ferramenta de consulta e comparação de preços, respeitando as lojas e os dados que coleta. Algumas considerações importantes:
 
-- **Artigo 154-A do Código Penal (Invasão de Dispositivo)**: Não se aplica. O projeto acessa apenas páginas de produtos visíveis a qualquer usuário anônimo, sem quebra de segredo, senhas ou áreas restritas.
-- **Artigo 187 do Código Civil (Abuso de Direito)**: Mitigado. Intervalos aleatórios (3 a 5 segundos) são aplicados entre requisições para não sobrecarregar os servidores das lojas.
-- **LGPD (Lei Geral de Proteção de Dados)**: Não se aplica. O projeto coleta apenas dados comerciais (preços, especificações técnicas de produtos), não dados pessoais de indivíduos.
-- **Lei 9.279/96 (Propriedade Industrial)**: Em conformidade. A comparação de preços para fins informativos é permitida; o projeto não copia layouts, não usa marcas para enganar consumidores e não deprecia concorrentes.
-- **robots.txt**: O acesso foi verificado e ajustado conforme as diretrizes publicadas pelas lojas.
+- **Apenas dados públicos**: O projeto acessa somente páginas de produtos que qualquer pessoa pode ver sem fazer login, sem quebrar nenhuma proteção ou acessar áreas restritas.
+- **Respeito aos servidores**: Para não sobrecarregar os sites das lojas, o projeto usa intervalos aleatórios entre as requisições, simulando uma navegação mais natural.
+- **Sem dados pessoais**: São coletados apenas informações comerciais (preços e especificações de produtos), nunca dados de usuários ou clientes.
+- **Uso informativo**: Os dados são apresentados para fins de comparação de custo-benefício e pertencem às respectivas lojas.
+- **Diretrizes das lojas**: O acesso foi verificado conforme as regras publicadas nos `robots.txt` de cada site e ajustado quando necessário.
 
-Os dados coletados são de caráter informativo e pertencem às respectivas lojas.
+Se você for usar ou modificar este projeto, mantenha essas práticas para continuar respeitando as lojas e os usuários.
 
 ## Diagnóstico e Solução de Problemas
 
